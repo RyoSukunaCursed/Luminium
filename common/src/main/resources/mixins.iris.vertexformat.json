@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.irisshaders.iris.mixin.vertices",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "net.irisshaders.iris.mixin.IrisMixinPlugin",
+  "client": [
+    "MixinBufferBuilder",
+    "MixinVertexFormat",
+    "block_rendering.MixinBufferBuilder_SeparateAo",
+    "block_rendering.MixinChunkRebuildTask",
+    "block_rendering.MixinClientLevel",
+    "block_rendering.MixinSectionCompiler",
+    "block_rendering.MixinSectionRenderDispatcher",
+    "immediate.MixinBufferSource",
+    "immediate.MixinLevelRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

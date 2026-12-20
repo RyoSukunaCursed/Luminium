@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[62,)"
+license="LGPL-3.0-only"
+
+[[mods]]
+modId="luminium"
+version="${version}"
+displayName="Luminium"
+authors="ryosukuna"
+credits="Unofficial Forge 26.1 port of Iris/Oculus. Original authors: coderbot, IMS212 (IrisShaders), Asek3 (Oculus)."
+logoFile="luminium-logo.png"
+clientSideOnly=true
+description='''
+Luminium is a modern shaders mod for Minecraft Forge 26.1 compatible with OptiFine/Iris shader packs. Works standalone or seamlessly alongside Vividium.
+'''
+
+[[dependencies.luminium]]
+    modId="forge"
+    mandatory=true
+    versionRange="[62,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.luminium]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.1,26.2)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.luminium]]
+    modId="vividium"
+    mandatory=false
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="CLIENT"
