@@ -1,0 +1,21 @@
+﻿# Gradle & Build
+.gradle/
+build/
+out/
+bin/
+run/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
